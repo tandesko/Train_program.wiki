@@ -18,6 +18,3 @@ Implementation of algorithm for train schedule.
 
 ## More description can be found in the code comments throughout the program.
 
-### Result
-![Test Image 1](1.png)
-
